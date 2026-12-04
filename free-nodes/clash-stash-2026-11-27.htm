@@ -293,22 +293,18 @@ A5：SSR为代理协议，轻量高效、抗干扰强，适合个性化分流；
 <div class="clearfix"></div>
 <div class="col-md-12 mt-5">
         <p>上一个：<a href="/free-nodes/2026-11-26-free-node-subscribe.htm">Open Clash免费节点 | 11月26日21.8M/S|免费Clash节点/Shadowrocket节点/Trojan节点/Singbox节点/V2ray节点/SSR节点节点推荐，安卓机场梯子</a></p>
+        <p>下一个：<a href="/free-nodes/2026-11-28-clash-node-daily-updates.htm">Open Clash免费节点 | 11月28日20.1M/S|免费Clash节点/V2ray节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点节点推荐，安卓机场梯子</a></p>
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Hysteria2 是否支持 UDP 加速？</h5></div>
+    <div class="panel-heading"><h5>Clash Premium 与普通版本有什么区别？</h5></div>
     <div class="panel-body">
-        支持。Hysteria2 通过 QUIC 协议原生支持 UDP 加速，对实时性要求高的应用（如游戏或语音通话）表现极佳，能显著降低延迟并提高连接稳定性。<hr />    </div>
+        Clash Premium 是增强版，支持更多功能如 TUN 模式、本地 DNS 解析、脚本规则和自定义代理链。它能实现更细致的流量控制和兼容更多协议，适合对网络有高级需求的用户使用。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess AEAD 加密在高封锁网络的作用？</h5></div>
+    <div class="panel-heading"><h5>V2Ray 的 VMess over WebSocket 适合什么场景？</h5></div>
     <div class="panel-body">
-        AEAD 加密可防止数据篡改和流量特征泄露，降低被封锁和 DPI 检测风险。保证节点长期可用，提高数据传输安全性和访问可靠性，优化用户科学上网体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 的配置文件在哪里保存？</h5></div>
-    <div class="panel-body">
-        Nekoray 的配置文件默认保存在程序目录下的 `config.json` 中。用户可手动备份此文件以迁移配置，也可使用导入导出功能在不同设备间同步节点数据。<hr />    </div>
+        VMess over WebSocket 可以伪装成正常的 Web 流量，适用于被封锁较严格的网络环境。它通过将代理流量嵌入 WebSocket 协议中，使流量更难被检测和拦截。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 如何选择合适混淆提高稳定性？</h5></div>
@@ -316,9 +312,29 @@ A5：SSR为代理协议，轻量高效、抗干扰强，适合个性化分流；
         选择混淆方式时应根据网络环境和封锁程度，例如 tls1.2_ticket_auth 可模拟 HTTPS 流量。合理组合协议和混淆可提升节点稳定性和抗封锁能力，确保长期科学上网体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Hysteria2 是否支持 UDP 加速？</h5></div>
+    <div class="panel-body">
+        支持。Hysteria2 通过 QUIC 协议原生支持 UDP 加速，对实时性要求高的应用（如游戏或语音通话）表现极佳，能显著降低延迟并提高连接稳定性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Potatso Lite 是否可以导入多个节点？</h5></div>
+    <div class="panel-body">
+        支持。用户可手动输入或扫描二维码导入多个节点，并可修改或删除节点信息。虽然不支持自动订阅更新，但足以满足轻量用户对节点管理和分流需求。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekoray 的配置文件在哪里保存？</h5></div>
+    <div class="panel-body">
+        Nekoray 的配置文件默认保存在程序目录下的 `config.json` 中。用户可手动备份此文件以迁移配置，也可使用导入导出功能在不同设备间同步节点数据。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Mellow 的全局代理如何启用？</h5></div>
     <div class="panel-body">
         在 Mellow 中可通过开启 TUN 模式来启用全局代理。启用后，系统的所有流量都会经过代理转发，可实现全面科学上网。需注意系统防火墙可能会提示权限请求。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>VMess AEAD 加密在高封锁网络的作用？</h5></div>
+    <div class="panel-body">
+        AEAD 加密可防止数据篡改和流量特征泄露，降低被封锁和 DPI 检测风险。保证节点长期可用，提高数据传输安全性和访问可靠性，优化用户科学上网体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>VLESS 的 XTLS 模式能提升传输效率吗？</h5></div>
@@ -328,22 +344,7 @@ A5：SSR为代理协议，轻量高效、抗干扰强，适合个性化分流；
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 策略组如何实现节点优先级切换？</h5></div>
     <div class="panel-body">
-        用户可以在 Clash 策略组中设置节点优先级，结合规则文件自动选择延迟低、稳定性高的节点处理流量。优化网页浏览、视频播放和游戏访问速度，提高整体网络效率。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的 VMess over WebSocket 适合什么场景？</h5></div>
-    <div class="panel-body">
-        VMess over WebSocket 可以伪装成正常的 Web 流量，适用于被封锁较严格的网络环境。它通过将代理流量嵌入 WebSocket 协议中，使流量更难被检测和拦截。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 是否可以导入多个节点？</h5></div>
-    <div class="panel-body">
-        支持。用户可手动输入或扫描二维码导入多个节点，并可修改或删除节点信息。虽然不支持自动订阅更新，但足以满足轻量用户对节点管理和分流需求。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Clash Premium 与普通版本有什么区别？</h5></div>
-    <div class="panel-body">
-        Clash Premium 是增强版，支持更多功能如 TUN 模式、本地 DNS 解析、脚本规则和自定义代理链。它能实现更细致的流量控制和兼容更多协议，适合对网络有高级需求的用户使用。    </div>
+        用户可以在 Clash 策略组中设置节点优先级，结合规则文件自动选择延迟低、稳定性高的节点处理流量。优化网页浏览、视频播放和游戏访问速度，提高整体网络效率。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -392,15 +393,15 @@ A5：SSR为代理协议，轻量高效、抗干扰强，适合个性化分流；
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2"><a href="/free-nodes/2026-11-4-clash-verge-rev-node-share.htm" title="Open Clash免费节点 | 11月4日22.3M/S|免费Shadowrocket节点/Trojan节点/SSR节点/V2ray节点/Singbox节点/Clash节点节点推荐，安卓机场梯子">Open Clash免费节点 | 11月4日22.3M/S|免费Shadowrocket节点/Trojan节点/SSR节点/V2ray节点/Singbox节点/Clash节点节点推荐，安卓机场梯子</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-14-clash-node-daily-updates.htm" title="Open Clash免费节点 | 11月14日20.7M/S|免费Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点/SSR节点/Clash节点节点推荐，安卓机场梯子">Open Clash免费节点 | 11月14日20.7M/S|免费Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点/SSR节点/Clash节点节点推荐，安卓机场梯子</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-26-clash-verge-rev-node-github.htm" title="Open Clash免费节点 | 10月26日19.2M/S|免费SSR节点/Shadowrocket节点/V2ray节点/Clash节点/Singbox节点/Trojan节点节点推荐，安卓机场梯子">Open Clash免费节点 | 10月26日19.2M/S|免费SSR节点/Shadowrocket节点/V2ray节点/Clash节点/Singbox节点/Trojan节点节点推荐，安卓机场梯子</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-node-2026-11-17.htm" title="Open Clash免费节点 | 11月17日19.4M/S|免费Trojan节点/Clash节点/Singbox节点/SSR节点/V2ray节点/Shadowrocket节点节点推荐，安卓机场梯子">Open Clash免费节点 | 11月17日19.4M/S|免费Trojan节点/Clash节点/Singbox节点/SSR节点/V2ray节点/Shadowrocket节点节点推荐，安卓机场梯子</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-node-2026-10-29.htm" title="Open Clash免费节点 | 10月29日20.8M/S|免费Singbox节点/V2ray节点/Shadowrocket节点/Trojan节点/SSR节点/Clash节点节点推荐，安卓机场梯子">Open Clash免费节点 | 10月29日20.8M/S|免费Singbox节点/V2ray节点/Shadowrocket节点/Trojan节点/SSR节点/Clash节点节点推荐，安卓机场梯子</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-10-clash-meta-github.htm" title="Open Clash免费节点 | 10月10日19.3M/S|免费V2ray节点/Singbox节点/Shadowrocket节点/SSR节点/Trojan节点/Clash节点节点推荐，安卓机场梯子">Open Clash免费节点 | 10月10日19.3M/S|免费V2ray节点/Singbox节点/Shadowrocket节点/SSR节点/Trojan节点/Clash节点节点推荐，安卓机场梯子</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-22-clash-node-daily-updates.htm" title="Open Clash免费节点 | 11月22日22M/S|免费Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Clash节点/Trojan节点节点推荐，安卓机场梯子">Open Clash免费节点 | 11月22日22M/S|免费Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Clash节点/Trojan节点节点推荐，安卓机场梯子</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-github-2026-10-19.htm" title="Open Clash免费节点 | 10月19日19.3M/S|免费SSR节点/Clash节点/Trojan节点/Shadowrocket节点/Singbox节点/V2ray节点节点推荐，安卓机场梯子">Open Clash免费节点 | 10月19日19.3M/S|免费SSR节点/Clash节点/Trojan节点/Shadowrocket节点/Singbox节点/V2ray节点节点推荐，安卓机场梯子</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-stash-2026-10-17.htm" title="Open Clash免费节点 | 10月17日19.2M/S|免费SSR节点/Singbox节点/V2ray节点/Trojan节点/Shadowrocket节点/Clash节点节点推荐，安卓机场梯子">Open Clash免费节点 | 10月17日19.2M/S|免费SSR节点/Singbox节点/V2ray节点/Trojan节点/Shadowrocket节点/Clash节点节点推荐，安卓机场梯子</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-stash-2026-10-13.htm" title="Open Clash免费节点 | 10月13日20.7M/S|免费Trojan节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点/SSR节点节点推荐，安卓机场梯子">Open Clash免费节点 | 10月13日20.7M/S|免费Trojan节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点/SSR节点节点推荐，安卓机场梯子</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-2026-10-31.htm" title="Open Clash免费节点 | 10月31日21.5M/S|免费SSR节点/Clash节点/Trojan节点/Shadowrocket节点/Singbox节点/V2ray节点节点推荐，安卓机场梯子">Open Clash免费节点 | 10月31日21.5M/S|免费SSR节点/Clash节点/Trojan节点/Shadowrocket节点/Singbox节点/V2ray节点节点推荐，安卓机场梯子</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-16-clash-verge-rev-nodes.htm" title="Open Clash免费节点 | 10月16日21.9M/S|免费Trojan节点/Clash节点/SSR节点/Singbox节点/V2ray节点/Shadowrocket节点节点推荐，安卓机场梯子">Open Clash免费节点 | 10月16日21.9M/S|免费Trojan节点/Clash节点/SSR节点/Singbox节点/V2ray节点/Shadowrocket节点节点推荐，安卓机场梯子</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-12-4-clash-verge-rev-node-share.htm" title="Open Clash免费节点 | 12月4日21.5M/S|免费Shadowrocket节点/Trojan节点/SSR节点/Singbox节点/V2ray节点/Clash节点节点推荐，安卓机场梯子">Open Clash免费节点 | 12月4日21.5M/S|免费Shadowrocket节点/Trojan节点/SSR节点/Singbox节点/V2ray节点/Clash节点节点推荐，安卓机场梯子</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-16-free-node-subscribe.htm" title="Open Clash免费节点 | 11月16日23M/S|免费Shadowrocket节点/V2ray节点/Trojan节点/SSR节点/Clash节点/Singbox节点节点推荐，安卓机场梯子">Open Clash免费节点 | 11月16日23M/S|免费Shadowrocket节点/V2ray节点/Trojan节点/SSR节点/Clash节点/Singbox节点节点推荐，安卓机场梯子</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-node-2026-12-1.htm" title="Open Clash免费节点 | 12月1日18.3M/S|免费SSR节点/Clash节点/V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点节点推荐，安卓机场梯子">Open Clash免费节点 | 12月1日18.3M/S|免费SSR节点/Clash节点/V2ray节点/Trojan节点/Singbox节点/Shadowrocket节点节点推荐，安卓机场梯子</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-28-clash-stash-node.htm" title="Open Clash免费节点 | 10月28日22.9M/S|免费SSR节点/Singbox节点/V2ray节点/Trojan节点/Clash节点/Shadowrocket节点节点推荐，安卓机场梯子">Open Clash免费节点 | 10月28日22.9M/S|免费SSR节点/Singbox节点/V2ray节点/Trojan节点/Clash节点/Shadowrocket节点节点推荐，安卓机场梯子</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/clash-verge-rev-windows-2026-11-21.htm" title="Open Clash免费节点 | 11月21日20.8M/S|免费Clash节点/V2ray节点/Shadowrocket节点/Singbox节点/Trojan节点/SSR节点节点推荐，安卓机场梯子">Open Clash免费节点 | 11月21日20.8M/S|免费Clash节点/V2ray节点/Shadowrocket节点/Singbox节点/Trojan节点/SSR节点节点推荐，安卓机场梯子</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-18-clash-meta-github.htm" title="Open Clash免费节点 | 11月18日19.3M/S|免费SSR节点/Trojan节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点节点推荐，安卓机场梯子">Open Clash免费节点 | 11月18日19.3M/S|免费SSR节点/Trojan节点/Singbox节点/V2ray节点/Clash节点/Shadowrocket节点节点推荐，安卓机场梯子</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-2-clash-node.htm" title="Open Clash免费节点 | 11月2日18.3M/S|免费Singbox节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点/Trojan节点节点推荐，安卓机场梯子">Open Clash免费节点 | 11月2日18.3M/S|免费Singbox节点/SSR节点/V2ray节点/Shadowrocket节点/Clash节点/Trojan节点节点推荐，安卓机场梯子</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -412,7 +413,10 @@ A5：SSR为代理协议，轻量高效、抗干扰强，适合个性化分流；
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">25</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">4</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+            </li>
+                        <li class="py-2">
+                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
